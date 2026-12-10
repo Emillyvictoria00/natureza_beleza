@@ -132,7 +132,7 @@ elif menu == "⛰️ Montanhas":
     
     ### 📏 Você sabia?
     O **Monte Everest** é a montanha mais alta do mundo acima do nível do mar: 
-    **8.848 metros!** 🏔️ Mas a montanha mais alta do mundo inteiro, 
+    **8.848 metros!** Mas a montanha mais alta do mundo inteiro, 
     se contarmos da base ao topo, é o **Mauna Kea**, no Havaí — a maior parte dela está debaixo d'água! 🌊⛰️
     """)
 
@@ -142,24 +142,24 @@ elif menu == "🌸 Curiosidades":
     col1, col2 = st.columns(2)
     
     with col1:
-        st.markdown("### 🪴 Plantas incríveis")
+        st.markdown("### Plantas incríveis")
         st.image("https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=400", use_container_width=True)
         st.write("As plantas conseguem sentir o ambiente ao redor — algumas até emitem sons quando precisam de água!")
         
         st.divider()
         
-        st.markdown("### 🐋 O maior ser vivo")
+        st.markdown("###  O maior ser vivo")
         st.image("https://images.unsplash.com/photo-1566900775201-034b14dcb8c4?w=400", use_container_width=True)
         st.write("A **baleia-azul** é o maior animal que já existiu na Terra — chega a 30 metros de comprimento!")
     
     with col2:
-        st.markdown("### 🌧️ A floresta que chove")
+        st.markdown("### A floresta que chove")
         st.image("https://images.unsplash.com/photo-1504744480895-7a89cf07e39a?w=400", use_container_width=True)
         st.write("A Floresta Amazônica cria sua própria chuva — as árvores liberam vapor que forma nuvens!")
         
         st.divider()
         
-        st.markdown("### 🌍 O planeta se recupera")
+        st.markdown("###  O planeta se recupera")
         st.image("https://images.unsplash.com/photo-1515169187536-40708703368c?w=400", use_container_width=True)
         st.write("Quando cuidamos bem da natureza, ela tem uma capacidade incrível de se recuperar e crescer ainda mais forte. 💚")
     
