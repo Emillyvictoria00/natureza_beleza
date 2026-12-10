@@ -3,7 +3,6 @@ import firebase_admin
 from firebase_admin import credentials, firestore
 
 # ------------------- CONFIGURAÇÕES -------------------
-# Deve ser sempre o primeiro comando Streamlit
 st.set_page_config(
     page_title="Beleza da Natureza",
     page_icon="🌿",
@@ -18,37 +17,97 @@ if not firebase_admin._apps:
 
 db = firestore.client()
 
-# ------------------- ESTILO VISUAL -------------------
+# ------------------- ESTILO VISUAL (TEMA ESCURO VERDE & AZUL) -------------------
 st.markdown("""
 <style>
+    /* Fundo principal preto profundo */
     .stApp {
-        background-color: #f8fffa;
+        background-color: #090d0b;
+        color: #e0e6e4;
     }
-    h1, h2, h3, .subtitulo {
-        color: #2d6a4f;
+
+    /* Título principal com degradê Verde e Azul */
+    h1 {
+        background: linear-gradient(90deg, #2ecc71, #00d2ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 800;
+        padding-bottom: 0.5rem;
+    }
+
+    /* Subtítulos alternando entre Verde Esmeralda e Azul Ciano */
+    h2, .subtitulo {
+        color: #2ecc71 !important;
         font-weight: bold;
     }
+    
+    h3 {
+        color: #00d2ff !important;
+        font-weight: bold;
+    }
+
     .subtitulo {
-        font-size: 1.5rem;
+        font-size: 1.6rem;
         margin-top: 2rem;
         margin-bottom: 1rem;
     }
-    div.stButton > button {
-        background-color: #40916c;
-        color: white;
-        border-radius: 12px;
-        font-weight: bold;
-        padding: 0.5rem 1.2rem;
-        border: none;
+
+    /* Textos gerais e listas em branco suave */
+    p, li, label, .stMarkdown {
+        color: #e0e6e4 !important;
     }
-    div.stButton > button:hover {
-        background-color: #2d6a4f;
-    }
-    .stImage img {
-        border-radius: 12px;
-    }
+
+    /* Barra lateral (Sidebar) escura com borda neon sutil */
     section[data-testid="stSidebar"] {
-        background-color: #e8f5e9;
+        background-color: #0d1512;
+        border-right: 1px solid #1f3a32;
+    }
+
+    /* Estilização do Formulário (Cartão escuro com borda azul/verde) */
+    div[data-testid="stForm"] {
+        background-color: #111b18;
+        border: 1px solid #2ecc71;
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: 0 4px 20px rgba(0, 210, 255, 0.1);
+    }
+
+    /* Campos de texto do formulário */
+    input, textarea, select {
+        background-color: #090d0b !important;
+        color: #ffffff !important;
+        border: 1px solid #1f3a32 !important;
+        border-radius: 8px !important;
+    }
+
+    /* Botão Enviar com degradê Verde e Azul */
+    div.stButton > button, div[data-testid="stFormSubmitButton"] > button {
+        background: linear-gradient(90deg, #2ecc71, #00d2ff);
+        color: #090d0b !important;
+        border-radius: 12px;
+        font-weight: 800;
+        padding: 0.6rem 1.5rem;
+        border: none;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    div.stButton > button:hover, div[data-testid="stFormSubmitButton"] > button:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 15px rgba(46, 204, 113, 0.6);
+    }
+
+    /* Bordas arredondadas e sombra suave nas imagens */
+    .stImage img {
+        border-radius: 14px;
+        border: 1px solid #1f3a32;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Caixas de aviso (st.info / st.success) */
+    div[data-testid="stAlert"] {
+        background-color: #111b18;
+        border-left: 5px solid #00d2ff;
+        color: #e0e6e4;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -202,3 +261,4 @@ if enviar:
             st.balloons()
         except Exception as e:
             st.error(f"Erro ao salvar no Firebase: {e}")
+
