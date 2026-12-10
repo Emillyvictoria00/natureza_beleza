@@ -125,10 +125,10 @@ elif menu == "⛰️ Montanhas":
     st.markdown("""
     ### 🏔️ As montanhas são essenciais para nós:
     
-    - 💧 São as **torres de água** do mundo — abrigam quase todo o gelo do planeta
-    - 🌡️ Influenciam o clima e os ventos
-    - 🏠 São lar de povos tradicionais e espécies únicas
-    - ⛰️ Representam desafio, beleza e força
+    -  São as **torres de água** do mundo — abrigam quase todo o gelo do planeta
+    -  Influenciam o clima e os ventos
+    -  São lar de povos tradicionais e espécies únicas
+    -  Representam desafio, beleza e força
     
     ### 📏 Você sabia?
     O **Monte Everest** é a montanha mais alta do mundo acima do nível do mar: 
