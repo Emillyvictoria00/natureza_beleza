@@ -115,7 +115,7 @@ st.markdown("""
 # ------------------- MENU -------------------
 menu = st.sidebar.selectbox(
     "🌿 Navegação",
-    ["🏠 Início", "🌳 Florestas", "🌊 Oceanos", "⛰️ Montanhas", "🌸 Curiosidades"]
+    ["🏠 Início", "🌳 Florestas", " Oceanos", "⛰️ Montanhas", "🌸 Curiosidades"]
 )
 
 # ------------------- PÁGINAS -------------------
