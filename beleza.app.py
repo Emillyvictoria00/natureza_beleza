@@ -133,7 +133,7 @@ elif menu == "⛰️ Montanhas":
     ### 📏 Você sabia?
     O **Monte Everest** é a montanha mais alta do mundo acima do nível do mar: 
     **8.848 metros!** Mas a montanha mais alta do mundo inteiro, 
-    se contarmos da base ao topo, é o **Mauna Kea**, no Havaí — a maior parte dela está debaixo d'água! 🌊⛰️
+    se contarmos da base ao topo, é o **Mauna Kea**, no Havaí  a maior parte dela está debaixo d'água! 🌊⛰️
     """)
 
 elif menu == "🌸 Curiosidades":
